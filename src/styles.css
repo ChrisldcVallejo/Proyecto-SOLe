@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --color-terracota: #e07a5f;
+  --color-verde-musgo: #4c5942;
+  --color-blanco-velado: #f7f5f0;
+
+  --color-principal: var(--color-terracota);
+  --color-secundario: var(--color-verde-musgo);
+  --color-fondo: var(--color-blanco-velado);
+  --color-texto: #333333;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans-serif: "Montserrat", Arial, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans-serif);
+  color: var(--color-texto);
+  margin: 0;
+  padding: 0;
+
+  /* --- ESTILOS PARA LA IMAGEN DE FONDO CORREGIDOS --- */
+  background-image: url("/Camino1.webp");
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+
+  /* Color de fondo opcional (si la imagen no carga) */
+  background-color: var(--color-fondo);
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+  color: var(--color-secundario);
+}
